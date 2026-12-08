@@ -21,5 +21,5 @@ description: 2026.12.08
 
 > ...kindness is costless but also priceless. A year later, I would only\
 > add that it compounds, and at a better rate than anything Charlie and I ever bought.\
-> \- Warren Buffet
+> \- **Warren Buffet**
 
